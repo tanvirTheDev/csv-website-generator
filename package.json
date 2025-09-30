@@ -1,0 +1,26 @@
+{
+  "name": "csv-to-website-generator",
+  "version": "1.0.0",
+  "description": "A Node.js script that reads CSV files and generates multiple React web applications",
+  "main": "generate.js",
+  "scripts": {
+    "start": "node generate.js",
+    "generate": "node generate.js"
+  },
+  "keywords": [
+    "csv",
+    "react",
+    "generator",
+    "website",
+    "template"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "csv-parser": "^3.0.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
